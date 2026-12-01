@@ -1,0 +1,6 @@
+{
+  "name": "DAPPER Algérie — Maison de Prêt-à-Porter Masculin",
+  "description": "Boutique de prêt-à-porter masculin Old Money & Quiet Luxury en Algérie. Livraison rapide 58 Wilayas et paiement à la livraison (COD).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
